@@ -4,7 +4,7 @@
 
 ## 운영 상태
 
-- 마지막 확인: 2026-11-28 · GitHub Actions 예약 실행
+- 마지막 확인: 2026-11-29 · GitHub Actions 예약 실행
 - 상태값: PENDING_REVIEW → HOLD / LIMITED_USE / PUBLISH_GENERAL / EXCLUDE
 - 검토 규칙: docs/GABA_VIDEO_REVIEW_RULES.md
 - 상세 DB: docs/GABA_VIDEO_DB.md
@@ -4911,6 +4911,63 @@ ID: PENDING-YYYYMMDD-VIDEOID
 - 제목 기반 주의 신호: 일반 설명 후보
 - 자동 우선순위: VIDEO 우선
 - 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261129-u6sLWxjHups
+
+- 상태: PENDING_REVIEW
+- 영상: [뇌를 푹 재워주는 GABA 이것 한 알로 아침까지 깨지 않고 잡니다! #수면장애 #야간뇨 #불면증](https://www.youtube.com/watch?v=u6sLWxjHups)
+- 채널: YouTube 검색: 가바 수면 영양제 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-11-29
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 질환·치료 표현
+- 자동 우선순위: SCIENCE/MEDICAL 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261129-PTzU3IZmtDs
+
+- 상태: PENDING_REVIEW
+- 영상: [Dopamine, Serotonin & GABA कैसे काम करते हैं? 🧠 \| Neurotransmitters Explained \| 3D Animation](https://www.youtube.com/watch?v=PTzU3IZmtDs)
+- 채널: YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-11-29
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 일반 설명 후보
+- 자동 우선순위: VIDEO 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261129-1ggpRicLr30
+
+- 상태: PENDING_REVIEW
+- 영상: [김치 유산균으로 만든 가바?](https://www.youtube.com/watch?v=1ggpRicLr30)
+- 채널: YouTube 검색: 과학자 GABA 신경전달물질 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-11-29
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 제품·브랜드 신호 · 권위 후보 검색 발견
+- 자동 우선순위: SCIENCE/MEDICAL + RIGHTS
+- 공개 큐 분류: 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외
 - 형식: Shorts 여부 확인 필요
 - 무엇을 어떻게 소개했나: 원문·자막 확인 전
 - 인물 소개: 확인 전
