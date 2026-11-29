@@ -1,10 +1,10 @@
 export const GABA_MONITOR_SNAPSHOT = {
   "checkedAt": "2026-11-29",
-  "checkedAtKst": "2026-11-29 16:28:38 KST",
-  "runId": "46238148804",
-  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/46238148804",
+  "checkedAtKst": "2026-11-29 16:53:19 KST",
+  "runId": "46240024375",
+  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/46240024375",
   "runOrigin": "GitHub Actions 예약 실행",
-  "scheduleExpression": "17 9 * * *",
+  "scheduleExpression": "37 9 * * *",
   "scheduleKst": "매일 09:17 KST · 지연 시 09:37 KST 재확인",
   "sourceChannels": 8,
   "registeredChannels": 8,
@@ -15,7 +15,7 @@ export const GABA_MONITOR_SNAPSHOT = {
     "GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts"
   ],
   "newCandidates": 3,
-  "newCandidatesThisRun": 3,
+  "newCandidatesThisRun": 0,
   "pendingReview": 267,
   "scienceMedicalPriority": 146,
   "videoPriority": 121,
@@ -419,7 +419,7 @@ export const GABA_MONITOR_SNAPSHOT = {
     {
       "date": "2026-11-29",
       "newCandidates": 3,
-      "newCandidatesThisRun": 3,
+      "newCandidatesThisRun": 0,
       "pendingReview": 267,
       "scienceMedicalPriority": 146,
       "videoPriority": 121,
