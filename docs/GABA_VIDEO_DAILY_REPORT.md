@@ -1,18 +1,18 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2026-12-02 01:06:13 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2026-12-02 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2026-12-02 01:32:38 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2026-12-02 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
-- 유사 콘텐츠 검색어 확인: 12/12
-- 검색어 보완 경로 사용: 2건
+- 유사 콘텐츠 검색어 확인: 7/12
+- 검색어 보완 경로 사용: 4건
 - Shorts 페이지 보완 수집: 0개 채널
 - 오늘 신규 후보(누적): 0건
 - 이번 실행 신규 후보: 0건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
-- 등록 영상 원문 링크: 14/14 접근 확인 · 링크 경고 0건
-- 권위·연구 출처 링크: 9/9 접근 확인 · 출처 링크 경고 0건
+- 등록 영상 원문 링크: 4/14 접근 확인 · 링크 경고 10건
+- 권위·연구 출처 링크: 8/9 접근 확인 · 출처 링크 경고 1건
 - 인물 출처 확인일: 2/9 기록 · 미기록 7건 · 이 날짜는 영상 발언·자막·권리·공개 승인이 아님
 - 등록 YouTube 메타데이터: 12/12 제목·채널 확인 · 메타데이터 경고 0건
 - 등록 YouTube 자막 트랙: 0/12 watch 페이지에서 발견 · 자막 경고 12건
@@ -30,7 +30,11 @@
 
 | 구분 | 내용 | 다음 조치 |
 | --- | --- | --- |
-| 없음 | 모든 등록 채널 응답 확인 | 다음 단계로 진행 |
+| 경고 | 검색어 가바 수면 영양제 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
+| 경고 | 검색어 GABA 뇌 신경 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
+| 경고 | 검색어 가바 스트레스 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
+| 경고 | 검색어 의사 GABA 신경전달물질 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
+| 경고 | 검색어 감마아미노부티르산 과학자 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 
 ## 수집 경로 보완
 
@@ -38,16 +42,27 @@
 
 ## 검색어 보완 경로
 
+- 가바 GABA 대학병원 신경과 Shorts → 의사 GABA 신경전달물질 Shorts
+- 가바 GABA 대학 연구 과학자 Shorts → 과학자 GABA 신경전달물질 Shorts
 - 감마아미노부티르산 대학병원 의사 Shorts → 의사 GABA 신경전달물질 Shorts
 - GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts
 
 ## 등록 영상 원문 링크 상태
 
-- 등록 영상 원문 링크에서 HTTP 경고 없음
+- 경고: https://www.youtube.com/watch?v=z-VLanhugWI&t=152s → fetch failed
+- 경고: https://www.youtube.com/watch?v=R14wnRPxOJ8 → fetch failed
+- 경고: https://www.youtube.com/watch?v=dzlxJOSL_Ik → fetch failed
+- 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → fetch failed
+- 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → fetch failed
+- 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → fetch failed
+- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → fetch failed
+- 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → fetch failed
+- 경고: https://www.youtube.com/shorts/rOFkZg09AoY → fetch failed
+- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → fetch failed
 
 ## 권위·연구 출처 링크 상태
 
-- 등록된 권위·연구 출처 링크에서 HTTP 경고 없음
+- 경고: https://www.youtube.com/@doctorLeeTV/about → fetch failed
 - 이 점검은 등록된 출처 URL의 접근 상태만 확인한다. 링크 접근 가능 여부는 인물 자격·영상 화자 일치·연구 내용·과학적 타당성·권리·공개 승인을 의미하지 않는다.
 
 ## 등록 YouTube 메타데이터 상태
