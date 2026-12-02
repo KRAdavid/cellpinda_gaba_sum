@@ -1,18 +1,18 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2026-12-03 06:34:12 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2026-12-03 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2026-12-03 06:57:41 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2026-12-03 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
-- 유사 콘텐츠 검색어 확인: 0/12
-- 검색어 보완 경로 사용: 0건
+- 유사 콘텐츠 검색어 확인: 7/12
+- 검색어 보완 경로 사용: 3건
 - Shorts 페이지 보완 수집: 0개 채널
-- 오늘 신규 후보(누적): 0건
-- 이번 실행 신규 후보: 0건
+- 오늘 신규 후보(누적): 4건
+- 이번 실행 신규 후보: 4건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
-- 등록 영상 원문 링크: 2/14 접근 확인 · 링크 경고 12건
-- 권위·연구 출처 링크: 6/9 접근 확인 · 출처 링크 경고 3건
+- 등록 영상 원문 링크: 6/14 접근 확인 · 링크 경고 8건
+- 권위·연구 출처 링크: 7/9 접근 확인 · 출처 링크 경고 2건
 - 인물 출처 확인일: 2/9 기록 · 미기록 7건 · 이 날짜는 영상 발언·자막·권리·공개 승인이 아님
 - 등록 YouTube 메타데이터: 12/12 제목·채널 확인 · 메타데이터 경고 0건
 - 등록 YouTube 자막 트랙: 0/12 watch 페이지에서 발견 · 자막 경고 12건
@@ -24,24 +24,20 @@
 
 | ID | 영상 | 채널 | 제목 기반 주의 신호 | 우선순위 | 공개 큐 분류 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 없음 | 신규 후보 없음 | - | - | - |
+| PENDING-20261203-lCFORAuXIVI | [GABA에 대해 당신이 몰랐던 사실](https://www.youtube.com/watch?v=lCFORAuXIVI) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261203-7MjqLRswCCc | [Right ways and wrong ways to take GABA](https://www.youtube.com/watch?v=7MjqLRswCCc) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261203-23IlC0Qjdvo | [Why Your GABA Supplement Might Be a Warning Sign](https://www.youtube.com/watch?v=23IlC0Qjdvo) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 섭취·상업성 신호 | SCIENCE/MEDICAL + RIGHTS | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261203-BlJdb6CjcXI | [GABA vs. Melatonin for Sleep](https://www.youtube.com/watch?v=BlJdb6CjcXI) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
 
 ## 채널 경고
 
 | 구분 | 내용 | 다음 조치 |
 | --- | --- | --- |
-| 경고 | 검색어 GABA 신경전달물질 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 가바 수면 영양제 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 | 경고 | 검색어 GABA 뇌 신경 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 | 경고 | 검색어 가바 스트레스 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 | 경고 | 검색어 의사 GABA 신경전달물질 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 과학자 GABA 신경전달물질 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 | 경고 | 검색어 감마아미노부티르산 의사 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 | 경고 | 검색어 감마아미노부티르산 과학자 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 가바 GABA 대학병원 신경과 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 가바 GABA 대학 연구 과학자 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 감마아미노부티르산 대학병원 의사 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 GABA 신경전달물질 대학 연구 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
 
 ## 수집 경로 보완
 
@@ -49,27 +45,24 @@
 
 ## 검색어 보완 경로
 
-- 기본 검색 경로로 모두 확인
+- 가바 GABA 대학병원 신경과 Shorts → GABA doctor Shorts
+- 감마아미노부티르산 대학병원 의사 Shorts → GABA doctor Shorts
+- GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts
 
 ## 등록 영상 원문 링크 상태
 
 - 경고: https://www.youtube.com/watch?v=z-VLanhugWI&t=152s → fetch failed
 - 경고: https://www.youtube.com/watch?v=zfW2JC3gMcU → fetch failed
 - 경고: https://www.youtube.com/watch?v=R14wnRPxOJ8 → fetch failed
-- 경고: https://www.youtube.com/watch?v=dzlxJOSL_Ik → fetch failed
 - 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → fetch failed
 - 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → fetch failed
 - 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → fetch failed
-- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → fetch failed
-- 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → fetch failed
 - 경고: https://www.youtube.com/shorts/rOFkZg09AoY → fetch failed
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → fetch failed
 - 경고: https://www.youtube.com/shorts/4xGSHxkMYew → fetch failed
 
 ## 권위·연구 출처 링크 상태
 
 - 경고: https://www.youtube.com/channel/UCR6sR1ITtHIz8GZqJOwqxDQ/about → fetch failed
-- 경고: https://www.youtube.com/@doctorLeeTV/about → fetch failed
 - 경고: https://www.youtube.com/channel/UCY-mXLM6DsS9cmSwlh0tqSA/about → fetch failed
 - 이 점검은 등록된 출처 URL의 접근 상태만 확인한다. 링크 접근 가능 여부는 인물 자격·영상 화자 일치·연구 내용·과학적 타당성·권리·공개 승인을 의미하지 않는다.
 
