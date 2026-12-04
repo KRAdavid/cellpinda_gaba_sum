@@ -1,43 +1,37 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2026-12-03 06:57:41 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2026-12-03 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2026-12-04 10:05:44 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2026-12-04 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
-- 유사 콘텐츠 검색어 확인: 7/12
-- 검색어 보완 경로 사용: 3건
+- 유사 콘텐츠 검색어 확인: 12/12
+- 검색어 보완 경로 사용: 2건
 - Shorts 페이지 보완 수집: 0개 채널
-- 오늘 신규 후보(누적): 4건
-- 이번 실행 신규 후보: 4건
+- 오늘 신규 후보(누적): 2건
+- 이번 실행 신규 후보: 2건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
-- 등록 영상 원문 링크: 6/14 접근 확인 · 링크 경고 8건
-- 권위·연구 출처 링크: 7/9 접근 확인 · 출처 링크 경고 2건
+- 등록 영상 원문 링크: 14/14 접근 확인 · 링크 경고 0건
+- 권위·연구 출처 링크: 9/9 접근 확인 · 출처 링크 경고 0건
 - 인물 출처 확인일: 2/9 기록 · 미기록 7건 · 이 날짜는 영상 발언·자막·권리·공개 승인이 아님
 - 등록 YouTube 메타데이터: 12/12 제목·채널 확인 · 메타데이터 경고 0건
-- 등록 YouTube 자막 트랙: 0/12 watch 페이지에서 발견 · 자막 경고 12건
+- 등록 YouTube 자막 트랙: 2/12 watch 페이지에서 발견 · 자막 경고 10건
 - 등록 YouTube 자막 본문: 0/12 본문 확인 · 본문 경고 12건 · HTTP 429 접근 제한 0건
-- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2026-12-03.md) · 트랙·본문 상태를 영상별로 보관
+- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2026-12-04.md) · 트랙·본문 상태를 영상별로 보관
 - 자동 공개: 0건 · 모든 후보는 VIDEO·SCIENCE/MEDICAL·RIGHTS 검토 전 PENDING_REVIEW
 
 ## 신규 후보
 
 | ID | 영상 | 채널 | 제목 기반 주의 신호 | 우선순위 | 공개 큐 분류 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- |
-| PENDING-20261203-lCFORAuXIVI | [GABA에 대해 당신이 몰랐던 사실](https://www.youtube.com/watch?v=lCFORAuXIVI) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
-| PENDING-20261203-7MjqLRswCCc | [Right ways and wrong ways to take GABA](https://www.youtube.com/watch?v=7MjqLRswCCc) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
-| PENDING-20261203-23IlC0Qjdvo | [Why Your GABA Supplement Might Be a Warning Sign](https://www.youtube.com/watch?v=23IlC0Qjdvo) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 섭취·상업성 신호 | SCIENCE/MEDICAL + RIGHTS | 일반 교육 검토 | PENDING_REVIEW |
-| PENDING-20261203-BlJdb6CjcXI | [GABA vs. Melatonin for Sleep](https://www.youtube.com/watch?v=BlJdb6CjcXI) | YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261204-6ESXVbfo6zU | [마그네슘·가바, 정말 수면에 효과 있을까?](https://www.youtube.com/watch?v=6ESXVbfo6zU) | YouTube 검색: 가바 수면 영양제 Shorts (keyword-discovery) | 효과·안전성 단정 신호 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261204-oTjyliCQd4o | [40대 잠 못 드는 밤? 테아닌·GABA, 진짜 효과는 다릅니다 #Shorts](https://www.youtube.com/watch?v=oTjyliCQd4o) | YouTube 검색: 감마아미노부티르산 의사 Shorts (keyword-discovery) | 효과·안전성 단정 신호 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | PENDING_REVIEW |
 
 ## 채널 경고
 
 | 구분 | 내용 | 다음 조치 |
 | --- | --- | --- |
-| 경고 | 검색어 GABA 뇌 신경 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 가바 스트레스 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 의사 GABA 신경전달물질 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 감마아미노부티르산 의사 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
-| 경고 | 검색어 감마아미노부티르산 과학자 Shorts: fetch failed; external search: external search returned no GABA Shorts metadata | 재시도 또는 수동 확인 |
+| 없음 | 모든 등록 채널 응답 확인 | 다음 단계로 진행 |
 
 ## 수집 경로 보완
 
@@ -45,25 +39,16 @@
 
 ## 검색어 보완 경로
 
-- 가바 GABA 대학병원 신경과 Shorts → GABA doctor Shorts
-- 감마아미노부티르산 대학병원 의사 Shorts → GABA doctor Shorts
+- 감마아미노부티르산 대학병원 의사 Shorts → 의사 GABA 신경전달물질 Shorts
 - GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts
 
 ## 등록 영상 원문 링크 상태
 
-- 경고: https://www.youtube.com/watch?v=z-VLanhugWI&t=152s → fetch failed
-- 경고: https://www.youtube.com/watch?v=zfW2JC3gMcU → fetch failed
-- 경고: https://www.youtube.com/watch?v=R14wnRPxOJ8 → fetch failed
-- 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → fetch failed
-- 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → fetch failed
-- 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → fetch failed
-- 경고: https://www.youtube.com/shorts/rOFkZg09AoY → fetch failed
-- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → fetch failed
+- 등록 영상 원문 링크에서 HTTP 경고 없음
 
 ## 권위·연구 출처 링크 상태
 
-- 경고: https://www.youtube.com/channel/UCR6sR1ITtHIz8GZqJOwqxDQ/about → fetch failed
-- 경고: https://www.youtube.com/channel/UCY-mXLM6DsS9cmSwlh0tqSA/about → fetch failed
+- 등록된 권위·연구 출처 링크에서 HTTP 경고 없음
 - 이 점검은 등록된 출처 URL의 접근 상태만 확인한다. 링크 접근 가능 여부는 인물 자격·영상 화자 일치·연구 내용·과학적 타당성·권리·공개 승인을 의미하지 않는다.
 
 ## 등록 YouTube 메타데이터 상태
@@ -80,10 +65,8 @@
 - 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/rOFkZg09AoY → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/4xGSHxkMYew → mobile YouTube watch page has no caption track metadata
 - 자막 트랙 발견은 자막 본문 확보·정확성·화자 확인을 의미하지 않는다. 사람 검토 전 요약과 공개 상태는 바꾸지 않는다.
 
@@ -96,10 +79,10 @@
 - 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → 자막 본문 요청 URL 없음
 - 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → 자막 본문 요청 URL 없음
 - 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → 자막 본문 요청 URL 없음
-- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → 자막 본문 요청 URL 없음
+- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → 자막 본문 응답 비어 있음
 - 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → 자막 본문 요청 URL 없음
 - 경고: https://www.youtube.com/shorts/rOFkZg09AoY → 자막 본문 요청 URL 없음
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → 자막 본문 요청 URL 없음
+- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → 자막 본문 응답 비어 있음
 - 경고: https://www.youtube.com/shorts/4xGSHxkMYew → 자막 본문 요청 URL 없음
 - HTTP 429 접근 제한: 0건 · 제한된 본문은 사람이 원문을 재생해 타임코드와 발언을 확인
 - 자막 본문 확인은 텍스트 응답의 존재만 점검한다. 번역 정확성·발언 맥락·화자·과학적 타당성·권리를 승인하지 않으며, 본문 확인 전 요약과 공개 상태를 바꾸지 않는다.
