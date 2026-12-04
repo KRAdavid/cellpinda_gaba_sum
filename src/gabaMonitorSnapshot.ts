@@ -1,10 +1,10 @@
 export const GABA_MONITOR_SNAPSHOT = {
   "checkedAt": "2026-12-04",
-  "checkedAtKst": "2026-12-04 10:05:44 KST",
-  "runId": "47240473911",
-  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/47240473911",
+  "checkedAtKst": "2026-12-04 10:24:50 KST",
+  "runId": "47243256868",
+  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/47243256868",
   "runOrigin": "GitHub Actions 예약 실행",
-  "scheduleExpression": "17 9 * * *",
+  "scheduleExpression": "37 9 * * *",
   "scheduleKst": "매일 09:17 KST · 지연 시 09:37 KST 재확인",
   "sourceChannels": 8,
   "registeredChannels": 8,
@@ -14,11 +14,11 @@ export const GABA_MONITOR_SNAPSHOT = {
     "감마아미노부티르산 대학병원 의사 Shorts → 의사 GABA 신경전달물질 Shorts",
     "GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts"
   ],
-  "newCandidates": 2,
-  "newCandidatesThisRun": 2,
-  "pendingReview": 273,
+  "newCandidates": 3,
+  "newCandidatesThisRun": 1,
+  "pendingReview": 274,
   "scienceMedicalPriority": 149,
-  "videoPriority": 124,
+  "videoPriority": 125,
   "pendingQueue": [
     {
       "id": "PENDING-20261204-6ESXVbfo6zU",
@@ -47,6 +47,19 @@ export const GABA_MONITOR_SNAPSHOT = {
       "nextAction": "질환·효과·안전성 표현 확인"
     },
     {
+      "id": "PENDING-20261204-7LrJe137xyE",
+      "title": "신경전달물질 GABA, 왜 사료에 넣을까?｜가축 스트레스 관리와 BIO-GABA",
+      "url": "https://www.youtube.com/watch?v=7LrJe137xyE",
+      "channel": "YouTube 검색: GABA 신경전달물질 Shorts (keyword-discovery)",
+      "priority": "VIDEO 우선",
+      "signals": [
+        "일반 설명 후보"
+      ],
+      "publicationGate": "GENERAL_EDUCATION_REVIEW",
+      "reviewer": "VIDEO",
+      "nextAction": "원문·자막·화자 확인"
+    },
+    {
       "id": "PENDING-20260922-_XGO7xk24jo",
       "title": "헴프씨드 GABA 뇌 건강 솔루션  #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오",
       "url": "https://www.youtube.com/watch?v=_XGO7xk24jo",
@@ -72,21 +85,6 @@ export const GABA_MONITOR_SNAPSHOT = {
         "섭취·상업성 신호"
       ],
       "publicationGate": "GENERAL_EDUCATION_REVIEW",
-      "reviewer": "SCIENCE/MEDICAL",
-      "nextAction": "질환·효과·안전성 표현 확인"
-    },
-    {
-      "id": "PENDING-20260922-26wX746Ga6M",
-      "title": "불면증 현대인의 고민과 해결책 #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오",
-      "url": "https://www.youtube.com/watch?v=26wX746Ga6M",
-      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
-      "priority": "SCIENCE/MEDICAL 우선",
-      "signals": [
-        "질환·치료 표현",
-        "효과·안전성 단정 신호",
-        "제품·브랜드 신호"
-      ],
-      "publicationGate": "PRODUCT_BRAND_QUARANTINE",
       "reviewer": "SCIENCE/MEDICAL",
       "nextAction": "질환·효과·안전성 표현 확인"
     }
@@ -421,11 +419,11 @@ export const GABA_MONITOR_SNAPSHOT = {
     },
     {
       "date": "2026-12-04",
-      "newCandidates": 2,
-      "newCandidatesThisRun": 2,
-      "pendingReview": 273,
+      "newCandidates": 3,
+      "newCandidatesThisRun": 1,
+      "pendingReview": 274,
       "scienceMedicalPriority": 149,
-      "videoPriority": 124,
+      "videoPriority": 125,
       "captionBodiesAvailable": 0,
       "captionBodiesChecked": 12,
       "captionBodyWarnings": 12,
@@ -455,8 +453,8 @@ export const GABA_MONITOR_SNAPSHOT = {
   "registeredVideoMetadataHealthy": 12,
   "registeredVideoMetadataWarnings": 0,
   "registeredVideoCaptionTracksChecked": 12,
-  "registeredVideoCaptionTracksAvailable": 2,
-  "registeredVideoCaptionTrackWarnings": 10,
+  "registeredVideoCaptionTracksAvailable": 0,
+  "registeredVideoCaptionTrackWarnings": 12,
   "registeredVideoCaptionBodiesChecked": 12,
   "registeredVideoCaptionBodiesAvailable": 0,
   "registeredVideoCaptionBodyWarnings": 12,
