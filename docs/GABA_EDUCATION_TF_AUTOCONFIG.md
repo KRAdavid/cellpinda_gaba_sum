@@ -20,7 +20,7 @@
 | 자동 공개 | `0건 유지` |
 
 <!-- GABA_TF_AUTOCONFIG_STATUS:START -->
-최신 자동 구성 확인: 2026-12-04 10:24:50 KST · GitHub Actions 예약 실행 [47243256868](https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/47243256868) · AI-OPS 자동 구성 ACTIVE · 핵심 역할 0/7 · 출처 사람 검토 0/5 · 국내 공개 승인 0/12 · 검토 대기 274건 · 자동 공개 0건. 이 수치는 사람 승인 상태를 자동으로 변경하지 않는다.
+최신 자동 구성 확인: 2026-12-05 16:47:02 KST · GitHub Actions 예약 실행 [47495763923](https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/47495763923) · AI-OPS 자동 구성 ACTIVE · 핵심 역할 0/7 · 출처 사람 검토 0/5 · 국내 공개 승인 0/12 · 검토 대기 274건 · 자동 공개 0건. 이 수치는 사람 승인 상태를 자동으로 변경하지 않는다.
 <!-- GABA_TF_AUTOCONFIG_STATUS:END -->
 
 ## AI-OPS 즉시 실행 업무
