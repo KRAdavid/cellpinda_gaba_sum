@@ -4,8 +4,8 @@
 
 ## 오늘의 큐
 
-- 검토 대기: 279건
-- SCIENCE/MEDICAL 또는 RIGHTS 선확인: 150건
+- 검토 대기: 281건
+- SCIENCE/MEDICAL 또는 RIGHTS 선확인: 152건
 - VIDEO 원문·자막 선확인: 129건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 34건
 
@@ -22,6 +22,8 @@
 
 | ID | 영상 | 발견 채널·경로 | 제목·공개 텍스트 주의 신호 | 권위 신호 구분 | 자동 우선순위 | 공개 큐 분류 | 첫 담당 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PENDING-20261207-0kFzJqyo7Kw | ["GABA: The Calming Neurotransmitter Explained \\| Biochemistry of the Nervous System"](https://www.youtube.com/watch?v=0kFzJqyo7Kw) | YouTube 검색: 의사 GABA 신경전달물질 Shorts (keyword-discovery) | 효과·안전성 단정 신호 · 권위 후보 검색 발견 | 권위 검색 발견 · 자격 미확인 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | SCIENCE/MEDICAL | PENDING_REVIEW |
+| PENDING-20261207-Lc6OWM2_wKI | [🌙멜라토닌 하나면 끝! 랩온랩 멜라가바닌으로 꿀잠 예약 💊#협찬 #랩온랩 #멜라가바닌 #식물성멜라토닌 #수면영양제 #이너슬리핑템 #멜라토닌 #수면보조제 #불면증해결 #꿀잠템](https://www.youtube.com/watch?v=Lc6OWM2_wKI) | YouTube 검색: 가바 수면 영양제 Shorts (keyword-discovery) | 질환·치료 표현 · 효과·안전성 단정 신호 · 섭취·상업성 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | SCIENCE/MEDICAL | PENDING_REVIEW |
 | PENDING-20261207-qwe7ezx9EIo | [GABA 가바 하루 섭취량, 숫자보다 기능성 원료명부터 보는 이유 #Shorts](https://www.youtube.com/watch?v=qwe7ezx9EIo) | YouTube 검색: GABA 신경전달물질 Shorts (keyword-discovery) | 섭취·상업성 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL + RIGHTS | 일반 교육 검토 | SCIENCE/MEDICAL → RIGHTS | PENDING_REVIEW |
 | PENDING-20261207-lfp0NDx5fMY | [흑미 #검은쌀 #블랙라이스 #안토시아닌 #가바 #GABA #감마오리자놀 #항산화 #잡곡밥 #흑미밥 #건강밥상 #건강잡곡](https://www.youtube.com/watch?v=lfp0NDx5fMY) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
 | PENDING-20260922-_XGO7xk24jo | [헴프씨드 GABA 뇌 건강 솔루션  #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오](https://www.youtube.com/watch?v=_XGO7xk24jo) | YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery) | 질환·치료 표현 · 제품·브랜드 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL 우선 | 제품·브랜드 공개 큐 제외 | SCIENCE/MEDICAL | PENDING_REVIEW |

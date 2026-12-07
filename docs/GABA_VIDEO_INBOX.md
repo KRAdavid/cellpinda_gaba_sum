@@ -5202,3 +5202,41 @@ ID: PENDING-YYYYMMDD-VIDEOID
 - 과학 감리: 미검토
 - 상업·권리 감리: 미검토
 - 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261207-Lc6OWM2_wKI
+
+- 상태: PENDING_REVIEW
+- 영상: [🌙멜라토닌 하나면 끝! 랩온랩 멜라가바닌으로 꿀잠 예약 💊#협찬 #랩온랩 #멜라가바닌 #식물성멜라토닌 #수면영양제 #이너슬리핑템 #멜라토닌 #수면보조제 #불면증해결 #꿀잠템](https://www.youtube.com/watch?v=Lc6OWM2_wKI)
+- 채널: YouTube 검색: 가바 수면 영양제 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-12-07
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 질환·치료 표현 · 효과·안전성 단정 신호 · 섭취·상업성 신호
+- 자동 우선순위: SCIENCE/MEDICAL 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261207-0kFzJqyo7Kw
+
+- 상태: PENDING_REVIEW
+- 영상: ["GABA: The Calming Neurotransmitter Explained \| Biochemistry of the Nervous System"](https://www.youtube.com/watch?v=0kFzJqyo7Kw)
+- 채널: YouTube 검색: 의사 GABA 신경전달물질 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-12-07
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 효과·안전성 단정 신호 · 권위 후보 검색 발견
+- 자동 우선순위: SCIENCE/MEDICAL 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
