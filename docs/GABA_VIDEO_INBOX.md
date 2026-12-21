@@ -5506,3 +5506,22 @@ ID: PENDING-YYYYMMDD-VIDEOID
 - 과학 감리: 미검토
 - 상업·권리 감리: 미검토
 - 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20261221-XCc_4f26Wy4
+
+- 상태: PENDING_REVIEW
+- 영상: [낙타유를 아시나요? 영양시리즈 8편 : 가바(GABA)아미노산, 카멜리셔스 두바이 슈퍼푸드 프리미엄 낙타유 명품 Camelicious](https://www.youtube.com/watch?v=XCc_4f26Wy4)
+- 채널: YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2026-12-21
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 일반 설명 후보
+- 자동 우선순위: VIDEO 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
