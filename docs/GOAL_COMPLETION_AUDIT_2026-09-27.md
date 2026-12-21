@@ -37,7 +37,7 @@
 - 오늘 예약 실행: 11:09 KST 재확인 시 `event=schedule` 미확인 · 수동 실행을 예약 성공으로 간주하지 않음
 
 <!-- GABA_GOAL_AUDIT_STATUS:START -->
-최신 자동 감리 동기화: 2026-12-20 14:33:25 KST · GitHub Actions 예약 실행 [50586507992](https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/50586507992) · 신규 누적 4건 · 이번 실행 4건 · 검토 대기 295건 · 제품·브랜드 격리 34건 · 자동 공개 0건. 예약 `event=schedule` 실행·사람 감리·공개 승인 전에는 목표 상태를 `ACTIVE · 사람 게이트 유지`로 둔다.
+최신 자동 감리 동기화: 2026-12-21 14:41:21 KST · GitHub Actions 예약 실행 [50737120459](https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/50737120459) · 신규 누적 0건 · 이번 실행 0건 · 검토 대기 295건 · 제품·브랜드 격리 34건 · 자동 공개 0건. 예약 `event=schedule` 실행·사람 감리·공개 승인 전에는 목표 상태를 `ACTIVE · 사람 게이트 유지`로 둔다.
 <!-- GABA_GOAL_AUDIT_STATUS:END -->
 
 ## 다음 회의의 첫 15분
