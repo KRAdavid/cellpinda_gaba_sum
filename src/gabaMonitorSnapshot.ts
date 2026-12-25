@@ -1,10 +1,10 @@
 export const GABA_MONITOR_SNAPSHOT = {
   "checkedAt": "2026-12-25",
-  "checkedAtKst": "2026-12-25 15:00:56 KST",
-  "runId": "51736083073",
-  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/51736083073",
+  "checkedAtKst": "2026-12-25 15:52:33 KST",
+  "runId": "51742811508",
+  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/51742811508",
   "runOrigin": "GitHub Actions 예약 실행",
-  "scheduleExpression": "17 9 * * *",
+  "scheduleExpression": "37 9 * * *",
   "scheduleKst": "매일 09:17 KST · 지연 시 09:37 KST 재확인",
   "sourceChannels": 8,
   "registeredChannels": 8,
@@ -14,12 +14,38 @@ export const GABA_MONITOR_SNAPSHOT = {
     "감마아미노부티르산 대학병원 의사 Shorts → 의사 GABA 신경전달물질 Shorts",
     "GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts"
   ],
-  "newCandidates": 0,
-  "newCandidatesThisRun": 0,
-  "pendingReview": 301,
+  "newCandidates": 2,
+  "newCandidatesThisRun": 2,
+  "pendingReview": 303,
   "scienceMedicalPriority": 158,
-  "videoPriority": 143,
+  "videoPriority": 145,
   "pendingQueue": [
+    {
+      "id": "PENDING-20261225-Gt86ldPGRME",
+      "title": "글리코 GABA 초콜릿 \\| 20년 넘게 팔린 이유 #Shorts",
+      "url": "https://www.youtube.com/watch?v=Gt86ldPGRME",
+      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
+      "priority": "VIDEO 우선",
+      "signals": [
+        "일반 설명 후보"
+      ],
+      "publicationGate": "GENERAL_EDUCATION_REVIEW",
+      "reviewer": "VIDEO",
+      "nextAction": "원문·자막·화자 확인"
+    },
+    {
+      "id": "PENDING-20261225-HJXMpZWJAD8",
+      "title": "잠들기 전 초콜릿을 먹으라는 이유 #글리코GABA포슬립 #요리 #간식 #요리템 #간식템 #꿀템 #먹템 #shorts",
+      "url": "https://www.youtube.com/watch?v=HJXMpZWJAD8",
+      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
+      "priority": "VIDEO 우선",
+      "signals": [
+        "일반 설명 후보"
+      ],
+      "publicationGate": "GENERAL_EDUCATION_REVIEW",
+      "reviewer": "VIDEO",
+      "nextAction": "원문·자막·화자 확인"
+    },
     {
       "id": "PENDING-20260922-_XGO7xk24jo",
       "title": "헴프씨드 GABA 뇌 건강 솔루션  #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오",
@@ -58,34 +84,6 @@ export const GABA_MONITOR_SNAPSHOT = {
       "signals": [
         "질환·치료 표현",
         "효과·안전성 단정 신호",
-        "제품·브랜드 신호"
-      ],
-      "publicationGate": "PRODUCT_BRAND_QUARANTINE",
-      "reviewer": "SCIENCE/MEDICAL",
-      "nextAction": "질환·효과·안전성 표현 확인"
-    },
-    {
-      "id": "PENDING-20260922-6QgcctlfBZU",
-      "title": "Supplement GABA to reduce stress! #shorts",
-      "url": "https://www.youtube.com/watch?v=6QgcctlfBZU",
-      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
-      "priority": "SCIENCE/MEDICAL 우선",
-      "signals": [
-        "효과·안전성 단정 신호",
-        "섭취·상업성 신호"
-      ],
-      "publicationGate": "GENERAL_EDUCATION_REVIEW",
-      "reviewer": "SCIENCE/MEDICAL",
-      "nextAction": "질환·효과·안전성 표현 확인"
-    },
-    {
-      "id": "PENDING-20260922-7h0wzAM7Frw",
-      "title": "'몽진환'은 어떤 제품일까요 ? #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오",
-      "url": "https://www.youtube.com/watch?v=7h0wzAM7Frw",
-      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
-      "priority": "SCIENCE/MEDICAL 우선",
-      "signals": [
-        "질환·치료 표현",
         "제품·브랜드 신호"
       ],
       "publicationGate": "PRODUCT_BRAND_QUARANTINE",
@@ -423,11 +421,11 @@ export const GABA_MONITOR_SNAPSHOT = {
     },
     {
       "date": "2026-12-25",
-      "newCandidates": 0,
-      "newCandidatesThisRun": 0,
-      "pendingReview": 301,
+      "newCandidates": 2,
+      "newCandidatesThisRun": 2,
+      "pendingReview": 303,
       "scienceMedicalPriority": 158,
-      "videoPriority": 143,
+      "videoPriority": 145,
       "captionBodiesAvailable": 0,
       "captionBodiesChecked": 12,
       "captionBodyWarnings": 12,

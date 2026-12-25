@@ -1,15 +1,15 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2026-12-25 15:00:56 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2026-12-25 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2026-12-25 15:52:33 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2026-12-25 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
 - 유사 콘텐츠 검색어 확인: 12/12
 - 검색어 보완 경로 사용: 2건
-- Shorts 페이지 보완 수집: 7개 채널
-- 오늘 신규 후보(누적): 0건
-- 이번 실행 신규 후보: 0건
+- Shorts 페이지 보완 수집: 6개 채널
+- 오늘 신규 후보(누적): 2건
+- 이번 실행 신규 후보: 2건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
 - 등록 영상 원문 링크: 14/14 접근 확인 · 링크 경고 0건
 - 권위·연구 출처 링크: 9/9 접근 확인 · 출처 링크 경고 0건
@@ -24,7 +24,8 @@
 
 | ID | 영상 | 채널 | 제목 기반 주의 신호 | 우선순위 | 공개 큐 분류 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 없음 | 신규 후보 없음 | - | - | - |
+| PENDING-20261225-HJXMpZWJAD8 | [잠들기 전 초콜릿을 먹으라는 이유 #글리코GABA포슬립 #요리 #간식 #요리템 #간식템 #꿀템 #먹템 #shorts](https://www.youtube.com/watch?v=HJXMpZWJAD8) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261225-Gt86ldPGRME | [글리코 GABA 초콜릿 \\| 20년 넘게 팔린 이유 #Shorts](https://www.youtube.com/watch?v=Gt86ldPGRME) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
 
 ## 채널 경고
 
@@ -38,7 +39,6 @@
 - 영양과학자 양과자: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 브레인튜브 Brain Doctor: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 30년 자율신경, 정이안한의원TV: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
-- SLEEP Dr. 신원철 꿀잠튜브: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 마음 튼튼, 뇌연구소 바이탈라이즈: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 비엠한방내과: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 
@@ -73,7 +73,7 @@
 - 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → mobile YouTube watch page has no caption track metadata
 - 경고: https://www.youtube.com/shorts/rOFkZg09AoY → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → mobile YouTube watch page has no caption track metadata
+- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → mobile YouTube watch page has no caption track metadata
 - 자막 트랙 발견은 자막 본문 확보·정확성·화자 확인을 의미하지 않는다. 사람 검토 전 요약과 공개 상태는 바꾸지 않는다.
 
 ## 등록 YouTube 자막 본문 상태
@@ -88,8 +88,8 @@
 - 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → 자막 본문 요청 URL 없음
 - 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → 자막 본문 요청 URL 없음
 - 경고: https://www.youtube.com/shorts/rOFkZg09AoY → 자막 본문 요청 URL 없음
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → 자막 본문 요청 URL 없음
-- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → 자막 본문 응답 비어 있음
+- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → 자막 본문 응답 비어 있음
+- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → 자막 본문 요청 URL 없음
 - HTTP 429 접근 제한: 0건 · 제한된 본문은 사람이 원문을 재생해 타임코드와 발언을 확인
 - 자막 본문 확인은 텍스트 응답의 존재만 점검한다. 번역 정확성·발언 맥락·화자·과학적 타당성·권리를 승인하지 않으며, 본문 확인 전 요약과 공개 상태를 바꾸지 않는다.
 
