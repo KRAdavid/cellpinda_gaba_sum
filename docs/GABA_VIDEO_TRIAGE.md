@@ -1,12 +1,12 @@
 # GABA 숏츠 감리 우선순위 보드
 
-> 자동 생성일: 2026-12-25 · 제목과 수집된 공개 설명 기반의 감리 보조 분류다. 권위·근거·권리·공개 승인을 판정하지 않는다.
+> 자동 생성일: 2026-12-26 · 제목과 수집된 공개 설명 기반의 감리 보조 분류다. 권위·근거·권리·공개 승인을 판정하지 않는다.
 
 ## 오늘의 큐
 
-- 검토 대기: 303건
+- 검토 대기: 304건
 - SCIENCE/MEDICAL 또는 RIGHTS 선확인: 158건
-- VIDEO 원문·자막 선확인: 145건
+- VIDEO 원문·자막 선확인: 146건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 34건
 
 ## 우선순위 정의
@@ -22,8 +22,7 @@
 
 | ID | 영상 | 발견 채널·경로 | 제목·공개 텍스트 주의 신호 | 권위 신호 구분 | 자동 우선순위 | 공개 큐 분류 | 첫 담당 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PENDING-20261225-Gt86ldPGRME | [글리코 GABA 초콜릿 \\| 20년 넘게 팔린 이유 #Shorts](https://www.youtube.com/watch?v=Gt86ldPGRME) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
-| PENDING-20261225-HJXMpZWJAD8 | [잠들기 전 초콜릿을 먹으라는 이유 #글리코GABA포슬립 #요리 #간식 #요리템 #간식템 #꿀템 #먹템 #shorts](https://www.youtube.com/watch?v=HJXMpZWJAD8) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
+| PENDING-20261226-kWreVSqzEIU | [Meet Acetylcholine & GABA! 🧠⚡ #Shorts](https://www.youtube.com/watch?v=kWreVSqzEIU) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
 | PENDING-20260922-_XGO7xk24jo | [헴프씨드 GABA 뇌 건강 솔루션  #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오](https://www.youtube.com/watch?v=_XGO7xk24jo) | YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery) | 질환·치료 표현 · 제품·브랜드 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL 우선 | 제품·브랜드 공개 큐 제외 | SCIENCE/MEDICAL | PENDING_REVIEW |
 | PENDING-20260922--azWbivGh5Y | [잠잘자게하는 성분 top 10 #수면영양제 #꿀잠비법 #멜라토닌 #가바 #수면장애 #불면증#수면영양제추천  #약사쇼츠 #꿀잠꿀팁 #건강정보 #약사채널 #약사쇼츠 #건강정보쇼츠](https://www.youtube.com/watch?v=-azWbivGh5Y) | YouTube 검색: 가바 수면 영양제 Shorts (keyword-discovery) | 질환·치료 표현 · 효과·안전성 단정 신호 · 섭취·상업성 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | SCIENCE/MEDICAL | PENDING_REVIEW |
 | PENDING-20260922-26wX746Ga6M | [불면증 현대인의 고민과 해결책 #GABA #가바 #공황장애 #몽진환 #불면증 #수면부족 #스트레스완화 #천연신경안정제 #가바몽진환 #케이지바이오](https://www.youtube.com/watch?v=26wX746Ga6M) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 질환·치료 표현 · 효과·안전성 단정 신호 · 제품·브랜드 신호 | 해당 없음 · 권위 신호 없음 | SCIENCE/MEDICAL 우선 | 제품·브랜드 공개 큐 제외 | SCIENCE/MEDICAL | PENDING_REVIEW |
@@ -325,6 +324,8 @@
 | PENDING-20261222-PaoYoeGgkvc | [천기누설 담양 토종 배추 핵심 성분 가바(GABA), 흡수율 높이는 바이노텍 기술 #shorts](https://www.youtube.com/watch?v=PaoYoeGgkvc) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
 | PENDING-20261224-bjlGkBJKuYE | [GABA Explained: Why Your Brain May Still Feel Wired #shorts](https://www.youtube.com/watch?v=bjlGkBJKuYE) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
 | PENDING-20261224-VcDzy1OQ_Dw | [유산균이 GABA까지 만든다고?｜유산균 기능성평가｜한국의과학연구원 분석센터｜KOLAS공인분석기관](https://www.youtube.com/watch?v=VcDzy1OQ_Dw) | YouTube 검색: 의사 GABA 신경전달물질 Shorts (keyword-discovery) | 일반 설명 후보 · 권위 후보 검색 발견 | 권위 검색 발견 · 자격 미확인 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
+| PENDING-20261225-Gt86ldPGRME | [글리코 GABA 초콜릿 \\| 20년 넘게 팔린 이유 #Shorts](https://www.youtube.com/watch?v=Gt86ldPGRME) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
+| PENDING-20261225-HJXMpZWJAD8 | [잠들기 전 초콜릿을 먹으라는 이유 #글리코GABA포슬립 #요리 #간식 #요리템 #간식템 #꿀템 #먹템 #shorts](https://www.youtube.com/watch?v=HJXMpZWJAD8) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 일반 설명 후보 | 해당 없음 · 권위 신호 없음 | VIDEO 우선 | 일반 교육 검토 | VIDEO | PENDING_REVIEW |
 
 ## 다음 행동
 
