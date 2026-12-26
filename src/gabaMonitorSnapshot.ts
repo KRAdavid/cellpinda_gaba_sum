@@ -1,10 +1,10 @@
 export const GABA_MONITOR_SNAPSHOT = {
   "checkedAt": "2026-12-26",
-  "checkedAtKst": "2026-12-26 14:54:19 KST",
-  "runId": "51905671993",
-  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/51905671993",
+  "checkedAtKst": "2026-12-26 15:32:35 KST",
+  "runId": "51909677510",
+  "runUrl": "https://github.com/KRAdavid/cellpinda_gaba_sum/actions/runs/51909677510",
   "runOrigin": "GitHub Actions 예약 실행",
-  "scheduleExpression": "17 9 * * *",
+  "scheduleExpression": "37 9 * * *",
   "scheduleKst": "매일 09:17 KST · 지연 시 09:37 KST 재확인",
   "sourceChannels": 8,
   "registeredChannels": 8,
@@ -14,12 +14,25 @@ export const GABA_MONITOR_SNAPSHOT = {
     "감마아미노부티르산 대학병원 의사 Shorts → 의사 GABA 신경전달물질 Shorts",
     "GABA 신경전달물질 대학 연구 Shorts → 과학자 GABA 신경전달물질 Shorts"
   ],
-  "newCandidates": 1,
+  "newCandidates": 2,
   "newCandidatesThisRun": 1,
-  "pendingReview": 304,
+  "pendingReview": 305,
   "scienceMedicalPriority": 158,
-  "videoPriority": 146,
+  "videoPriority": 147,
   "pendingQueue": [
+    {
+      "id": "PENDING-20261226-KkzLNYszywM",
+      "title": "GABA Is Your Brain's Brake Pedal #Shorts #SeniorHealth",
+      "url": "https://www.youtube.com/watch?v=KkzLNYszywM",
+      "channel": "YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery)",
+      "priority": "VIDEO 우선",
+      "signals": [
+        "일반 설명 후보"
+      ],
+      "publicationGate": "GENERAL_EDUCATION_REVIEW",
+      "reviewer": "VIDEO",
+      "nextAction": "원문·자막·화자 확인"
+    },
     {
       "id": "PENDING-20261226-kWreVSqzEIU",
       "title": "Meet Acetylcholine & GABA! 🧠⚡ #Shorts",
@@ -74,20 +87,6 @@ export const GABA_MONITOR_SNAPSHOT = {
         "제품·브랜드 신호"
       ],
       "publicationGate": "PRODUCT_BRAND_QUARANTINE",
-      "reviewer": "SCIENCE/MEDICAL",
-      "nextAction": "질환·효과·안전성 표현 확인"
-    },
-    {
-      "id": "PENDING-20260922-6QgcctlfBZU",
-      "title": "Supplement GABA to reduce stress! #shorts",
-      "url": "https://www.youtube.com/watch?v=6QgcctlfBZU",
-      "channel": "YouTube 검색: 가바 스트레스 Shorts (keyword-discovery)",
-      "priority": "SCIENCE/MEDICAL 우선",
-      "signals": [
-        "효과·안전성 단정 신호",
-        "섭취·상업성 신호"
-      ],
-      "publicationGate": "GENERAL_EDUCATION_REVIEW",
       "reviewer": "SCIENCE/MEDICAL",
       "nextAction": "질환·효과·안전성 표현 확인"
     }
@@ -422,11 +421,11 @@ export const GABA_MONITOR_SNAPSHOT = {
     },
     {
       "date": "2026-12-26",
-      "newCandidates": 1,
+      "newCandidates": 2,
       "newCandidatesThisRun": 1,
-      "pendingReview": 304,
+      "pendingReview": 305,
       "scienceMedicalPriority": 158,
-      "videoPriority": 146,
+      "videoPriority": 147,
       "captionBodiesAvailable": 0,
       "captionBodiesChecked": 12,
       "captionBodyWarnings": 12,
@@ -447,8 +446,8 @@ export const GABA_MONITOR_SNAPSHOT = {
   "registeredVideoLinksHealthy": 14,
   "registeredVideoLinkWarnings": 0,
   "registeredEvidenceLinksChecked": 9,
-  "registeredEvidenceLinksHealthy": 8,
-  "registeredEvidenceLinkWarnings": 1,
+  "registeredEvidenceLinksHealthy": 9,
+  "registeredEvidenceLinkWarnings": 0,
   "registeredAuthoritySourcesWithEvidence": 9,
   "registeredAuthoritySourceDatesChecked": 2,
   "registeredAuthoritySourceDatesMissing": 7,
@@ -456,8 +455,8 @@ export const GABA_MONITOR_SNAPSHOT = {
   "registeredVideoMetadataHealthy": 12,
   "registeredVideoMetadataWarnings": 0,
   "registeredVideoCaptionTracksChecked": 12,
-  "registeredVideoCaptionTracksAvailable": 3,
-  "registeredVideoCaptionTrackWarnings": 9,
+  "registeredVideoCaptionTracksAvailable": 0,
+  "registeredVideoCaptionTrackWarnings": 12,
   "registeredVideoCaptionBodiesChecked": 12,
   "registeredVideoCaptionBodiesAvailable": 0,
   "registeredVideoCaptionBodyWarnings": 12,
