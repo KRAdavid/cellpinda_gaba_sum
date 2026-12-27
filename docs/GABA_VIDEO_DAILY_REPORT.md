@@ -1,31 +1,32 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2026-12-26 15:32:35 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2026-12-26 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2026-12-27 14:46:20 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2026-12-27 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
 - 유사 콘텐츠 검색어 확인: 12/12
 - 검색어 보완 경로 사용: 2건
-- Shorts 페이지 보완 수집: 8개 채널
-- 오늘 신규 후보(누적): 2건
-- 이번 실행 신규 후보: 1건
+- Shorts 페이지 보완 수집: 7개 채널
+- 오늘 신규 후보(누적): 3건
+- 이번 실행 신규 후보: 3건
 - 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
 - 등록 영상 원문 링크: 14/14 접근 확인 · 링크 경고 0건
-- 권위·연구 출처 링크: 9/9 접근 확인 · 출처 링크 경고 0건
+- 권위·연구 출처 링크: 7/9 접근 확인 · 출처 링크 경고 2건
 - 인물 출처 확인일: 2/9 기록 · 미기록 7건 · 이 날짜는 영상 발언·자막·권리·공개 승인이 아님
 - 등록 YouTube 메타데이터: 12/12 제목·채널 확인 · 메타데이터 경고 0건
 - 등록 YouTube 자막 트랙: 0/12 watch 페이지에서 발견 · 자막 경고 12건
 - 등록 YouTube 자막 본문: 0/12 본문 확인 · 본문 경고 12건 · HTTP 429 접근 제한 0건
-- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2026-12-26.md) · 트랙·본문 상태를 영상별로 보관
+- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2026-12-27.md) · 트랙·본문 상태를 영상별로 보관
 - 자동 공개: 0건 · 모든 후보는 VIDEO·SCIENCE/MEDICAL·RIGHTS 검토 전 PENDING_REVIEW
 
 ## 신규 후보
 
 | ID | 영상 | 채널 | 제목 기반 주의 신호 | 우선순위 | 공개 큐 분류 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- |
-| PENDING-20261226-kWreVSqzEIU | [Meet Acetylcholine & GABA! 🧠⚡ #Shorts](https://www.youtube.com/watch?v=kWreVSqzEIU) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
-| PENDING-20261226-KkzLNYszywM | [GABA Is Your Brain's Brake Pedal #Shorts #SeniorHealth](https://www.youtube.com/watch?v=KkzLNYszywM) | YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261227-YoSQ_PtB88A | [GABA Deficiency: How Chronic Stress May Disrupt Brain Balance #shorts](https://www.youtube.com/watch?v=YoSQ_PtB88A) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 질환·치료 표현 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261227-iofpLR4BiUo | [GABA Deficiency: How Chronic Stress May Disrupt Brain Balance #shorts](https://www.youtube.com/watch?v=iofpLR4BiUo) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 질환·치료 표현 | SCIENCE/MEDICAL 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| PENDING-20261227-QiZLIsiFeBo | [34   Gabbar Says Stop   GABA vs Glutamate Made Easy](https://www.youtube.com/watch?v=QiZLIsiFeBo) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
 
 ## 채널 경고
 
@@ -35,7 +36,6 @@
 
 ## 수집 경로 보완
 
-- 셀럽의 건강비결: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 교육하는 의사! 이동환TV: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 영양과학자 양과자: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 브레인튜브 Brain Doctor: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
@@ -55,7 +55,8 @@
 
 ## 권위·연구 출처 링크 상태
 
-- 등록된 권위·연구 출처 링크에서 HTTP 경고 없음
+- 경고: https://mediahub.seoul.go.kr/archives/1135642 → fetch failed
+- 경고: https://e-jsm.org/upload/jsm-13-2-60.pdf → fetch failed
 - 이 점검은 등록된 출처 URL의 접근 상태만 확인한다. 링크 접근 가능 여부는 인물 자격·영상 화자 일치·연구 내용·과학적 타당성·권리·공개 승인을 의미하지 않는다.
 
 ## 등록 YouTube 메타데이터 상태
@@ -65,18 +66,18 @@
 
 ## 등록 YouTube 자막 트랙 상태
 
-- 경고: https://www.youtube.com/watch?v=z-VLanhugWI&t=152s → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/watch?v=zfW2JC3gMcU → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/watch?v=R14wnRPxOJ8 → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/watch?v=dzlxJOSL_Ik → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/rOFkZg09AoY → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → mobile YouTube watch page has no caption track metadata
-- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → mobile YouTube watch page has no caption track metadata
+- 경고: https://www.youtube.com/watch?v=z-VLanhugWI&t=152s → 429 Too Many Requests
+- 경고: https://www.youtube.com/watch?v=zfW2JC3gMcU → 429 Too Many Requests
+- 경고: https://www.youtube.com/watch?v=R14wnRPxOJ8 → 429 Too Many Requests
+- 경고: https://www.youtube.com/watch?v=dzlxJOSL_Ik → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/Cnk0PGn9YBM → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/RLAU1VWGsaI → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/vnocd9ZVJj0 → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/BiZXS_ojLUA → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/7Zsxm9Wh2Yg → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/rOFkZg09AoY → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/4MTqi-bapLY → 429 Too Many Requests
+- 경고: https://www.youtube.com/shorts/4xGSHxkMYew → 429 Too Many Requests
 - 자막 트랙 발견은 자막 본문 확보·정확성·화자 확인을 의미하지 않는다. 사람 검토 전 요약과 공개 상태는 바꾸지 않는다.
 
 ## 등록 YouTube 자막 본문 상태
