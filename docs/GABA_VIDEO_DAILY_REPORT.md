@@ -1,32 +1,30 @@
 # GABA Shorts 일일 모니터 리포트
 
-> 자동 생성일: 2027-01-01 16:31:19 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 37 9 * * * · 기준일 2027-01-01 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
+> 자동 생성일: 2027-01-02 15:17:57 KST · 실행 출처: GitHub Actions 예약 실행 · 예약 트리거: 17 9 * * * · 기준일 2027-01-02 · 이 문서는 공개 승인 기록이 아니라 팀 검토 입력이다.
 
 ## 오늘의 실행 요약
 
 - 채널 확인: 8/8
 - 유사 콘텐츠 검색어 확인: 12/12
 - 검색어 보완 경로 사용: 2건
-- Shorts 페이지 보완 수집: 7개 채널
-- 오늘 신규 후보(누적): 3건
-- 이번 실행 신규 후보: 1건
-- 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 1건
+- Shorts 페이지 보완 수집: 5개 채널
+- 오늘 신규 후보(누적): 0건
+- 이번 실행 신규 후보: 0건
+- 제품·브랜드 신호로 일반 GABA 공개 큐에서 자동 제외: 0건
 - 등록 영상 원문 링크: 14/14 접근 확인 · 링크 경고 0건
-- 권위·연구 출처 링크: 8/9 접근 확인 · 출처 링크 경고 1건
+- 권위·연구 출처 링크: 9/9 접근 확인 · 출처 링크 경고 0건
 - 인물 출처 확인일: 2/9 기록 · 미기록 7건 · 이 날짜는 영상 발언·자막·권리·공개 승인이 아님
 - 등록 YouTube 메타데이터: 12/12 제목·채널 확인 · 메타데이터 경고 0건
 - 등록 YouTube 자막 트랙: 0/12 watch 페이지에서 발견 · 자막 경고 12건
 - 등록 YouTube 자막 본문: 0/12 본문 확인 · 본문 경고 12건 · HTTP 429 접근 제한 0건
-- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2027-01-01.md) · 트랙·본문 상태를 영상별로 보관
+- 자막 상세 감사: [영상별 기록](gaba-video-daily/GABA_VIDEO_CAPTION_AUDIT_2027-01-02.md) · 트랙·본문 상태를 영상별로 보관
 - 자동 공개: 0건 · 모든 후보는 VIDEO·SCIENCE/MEDICAL·RIGHTS 검토 전 PENDING_REVIEW
 
 ## 신규 후보
 
 | ID | 영상 | 채널 | 제목 기반 주의 신호 | 우선순위 | 공개 큐 분류 | 상태 |
 | --- | --- | --- | --- | --- | --- | --- |
-| PENDING-20270101-vP8AAXjFl9U | [NASA의 거미에게 카페인 실험... 카페인포뮬러(+GABA)...!! ☕ #shorts #셀핀다 #cellpinda #gaba](https://www.youtube.com/watch?v=vP8AAXjFl9U) | YouTube 검색: 가바 스트레스 Shorts (keyword-discovery) | 제품·브랜드 신호 | SCIENCE/MEDICAL + RIGHTS | 제품·브랜드 공개 큐 제외 | PENDING_REVIEW |
-| PENDING-20270101-zkWzri9Qf3A | [GABA for Deep Sleep: 10 Times More? We Checked the Studies #shorts](https://www.youtube.com/watch?v=zkWzri9Qf3A) | YouTube 검색: 가바 GABA 대학 연구 과학자 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
-| PENDING-20270101-2f18s5qxRao | [수면마취의 비밀은 뇌의 스위치를 꺼버리는것!#프로포폴#수면내시경#GABA](https://www.youtube.com/watch?v=2f18s5qxRao) | YouTube 검색: GABA 신경전달물질 Shorts (keyword-discovery) | 일반 설명 후보 | VIDEO 우선 | 일반 교육 검토 | PENDING_REVIEW |
+| 없음 | 신규 후보 없음 | - | - | - |
 
 ## 채널 경고
 
@@ -38,11 +36,9 @@
 
 - 셀럽의 건강비결: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 교육하는 의사! 이동환TV: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
-- 영양과학자 양과자: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 브레인튜브 Brain Doctor: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - SLEEP Dr. 신원철 꿀잠튜브: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 - 마음 튼튼, 뇌연구소 바이탈라이즈: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
-- 비엠한방내과: RSS 503 Service Unavailable → Shorts 페이지로 보완 수집
 
 ## 검색어 보완 경로
 
@@ -55,7 +51,7 @@
 
 ## 권위·연구 출처 링크 상태
 
-- 경고: https://e-jsm.org/upload/jsm-13-2-60.pdf → fetch failed
+- 등록된 권위·연구 출처 링크에서 HTTP 경고 없음
 - 이 점검은 등록된 출처 URL의 접근 상태만 확인한다. 링크 접근 가능 여부는 인물 자격·영상 화자 일치·연구 내용·과학적 타당성·권리·공개 승인을 의미하지 않는다.
 
 ## 등록 YouTube 메타데이터 상태
