@@ -5886,3 +5886,41 @@ ID: PENDING-YYYYMMDD-VIDEOID
 - 과학 감리: 미검토
 - 상업·권리 감리: 미검토
 - 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20270102-nvN_tjH5-GI
+
+- 상태: PENDING_REVIEW
+- 영상: [가바펜틴은 GABA에서 이름을 따왔지만, GABA에 작용하지 않는다🧠#shorts #바이럴 #추천 #신경과학 #좋아요](https://www.youtube.com/watch?v=nvN_tjH5-GI)
+- 채널: YouTube 검색: GABA 뇌 신경 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2027-01-02
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 일반 설명 후보
+- 자동 우선순위: VIDEO 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
+
+### PENDING-20270102-XWI9BT2ovQU
+
+- 상태: PENDING_REVIEW
+- 영상: [GABA Receptors Explained 🧠 \| How GABA Inhibits Neuronal Activity](https://www.youtube.com/watch?v=XWI9BT2ovQU)
+- 채널: YouTube 검색: 가바 GABA 대학병원 신경과 Shorts (keyword-discovery)
+- 공개일: 확인 필요
+- 수집일: 2027-01-02
+- 키워드 일치: 가바/GABA 제목
+- 공개 설명(자동 수집): 없음
+- 제목 기반 주의 신호: 일반 설명 후보
+- 자동 우선순위: VIDEO 우선
+- 공개 큐 분류: 일반 교육 공개 전 사람 감리
+- 형식: Shorts 여부 확인 필요
+- 무엇을 어떻게 소개했나: 원문·자막 확인 전
+- 인물 소개: 확인 전
+- 과학 감리: 미검토
+- 상업·권리 감리: 미검토
+- 다음 담당: VIDEO → SCIENCE/MEDICAL → RIGHTS
